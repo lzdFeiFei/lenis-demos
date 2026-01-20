@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Demo9 · 滚动容器模式</title>
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="brand"><a class="link" href="../">← 返回</a> Demo9 · 滚动容器</div>
+      <nav class="nav">
+        <button class="btn" data-scroll-to="#container">容器</button>
+        <button class="btn" data-scroll-to="#notes">要点</button>
+      </nav>
+      <div class="actions">
+        <button id="modeNative" class="btn btn-ghost" type="button">原生滚动</button>
+        <button id="modeLenis" class="btn btn-active" type="button">Lenis 滚动</button>
+      </div>
+    </header>
+
+    <main class="page">
+      <section class="section">
+        <div class="card">
+          <h1>在一个容器里启用 Lenis</h1>
+          <p class="muted">
+            不是滚动整个 window，而是让某个容器（类似弹窗/侧栏/面板）拥有独立的丝滑滚动。
+          </p>
+          <p class="hint">入口代码：<code>src/demo9/main.js</code></p>
+        </div>
+      </section>
+
+      <section id="container" class="section section-alt">
+        <div class="card">
+          <h2>滚动容器</h2>
+          <div class="container-shell">
+            <div class="container-wrap" id="wrap">
+              <div class="container-content" id="content">
+                <div class="container-hero">
+                  <div class="container-badge">SCROLL AREA</div>
+                  <div class="container-title">Inside Container</div>
+                </div>
+                <div class="container-grid">
+                  <div class="container-item">A</div>
+                  <div class="container-item">B</div>
+                  <div class="container-item">C</div>
+                  <div class="container-item">D</div>
+                  <div class="container-item">E</div>
+                  <div class="container-item">F</div>
+                  <div class="container-item">G</div>
+                  <div class="container-item">H</div>
+                  <div class="container-item">I</div>
+                  <div class="container-item">J</div>
+                  <div class="container-item">K</div>
+                  <div class="container-item">L</div>
+                </div>
+                <div class="container-foot">继续滚动到这里。</div>
+              </div>
+            </div>
+            <div class="meta meta-story">
+              <div>mode: <span id="mode">Lenis</span></div>
+              <div>scrollY: <span id="scrollY">0</span></div>
+              <div>velocity: <span id="velocity">0</span></div>
+              <div>limit: <span id="limit">0</span></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="notes" class="section">
+        <div class="card">
+          <h2>要点</h2>
+          <ul>
+            <li>Lenis 支持指定 <code>wrapper</code> / <code>content</code> 来接管某个滚动区域</li>
+            <li>适合弹窗内容、侧栏、内嵌页面等场景</li>
+          </ul>
+          <div class="row">
+            <a class="btn" href="../demo3/">回 Demo3（视差作品页）</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <script type="module" src="/src/demo9/main.js"></script>
+  </body>
+</html>
+

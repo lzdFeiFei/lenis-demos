@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Demo4 · 滚动叙事</title>
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="brand"><a class="link" href="../">← 返回</a> Demo4 · 滚动叙事</div>
+      <nav class="nav">
+        <button class="btn" data-scroll-to="#intro">Intro</button>
+        <button class="btn" data-scroll-to="#story">Story</button>
+        <button class="btn" data-scroll-to="#end">End</button>
+      </nav>
+      <div class="actions">
+        <button id="modeNative" class="btn btn-ghost" type="button">原生滚动</button>
+        <button id="modeLenis" class="btn btn-active" type="button">Lenis 滚动</button>
+      </div>
+    </header>
+
+    <main class="page">
+      <section id="intro" class="section">
+        <div class="card">
+          <h1>Scrollytelling（滚动叙事）</h1>
+          <p class="muted">
+            左侧是分段文字（steps），右侧是 sticky 的视觉面板。滚动到不同段落时，视觉面板随段落切换。
+          </p>
+          <p class="hint">入口代码：<code>src/demo4/main.js</code></p>
+        </div>
+      </section>
+
+      <section id="story" class="section section-alt">
+        <div class="card story-card">
+          <div class="story">
+            <div class="story-steps">
+              <article class="step" data-step="0">
+                <h3>01 · 设定氛围</h3>
+                <p>滚动触发，视觉面板切换为紫色主题，并轻微漂浮。</p>
+              </article>
+              <article class="step" data-step="1">
+                <h3>02 · 信息聚焦</h3>
+                <p>进入第二段，主题变为蓝色，出现强调线条。</p>
+              </article>
+              <article class="step" data-step="2">
+                <h3>03 · 冲突与转折</h3>
+                <p>第三段使用暖色，增加旋转与缩放，让节奏更紧。</p>
+              </article>
+              <article class="step" data-step="3">
+                <h3>04 · 收束与落点</h3>
+                <p>最后一段回归中性色，露出标题与标签。</p>
+              </article>
+            </div>
+
+            <aside class="story-visual">
+              <div class="visual-panel">
+                <div class="visual-bg"></div>
+                <div class="visual-shape"></div>
+                <div class="visual-lines"></div>
+                <div class="visual-text">
+                  <div class="visual-title">STORY</div>
+                  <div class="visual-tags">scroll · trigger · state</div>
+                </div>
+              </div>
+              <div class="meta meta-story">
+                <div>mode: <span id="mode">Lenis</span></div>
+                <div>activeStep: <span id="activeStep">0</span></div>
+                <div>scrollY: <span id="scrollY">0</span></div>
+                <div>velocity: <span id="velocity">0</span></div>
+              </div>
+            </aside>
+          </div>
+        </div>
+      </section>
+
+      <section id="end" class="section">
+        <div class="card">
+          <h2>你可以怎么用</h2>
+          <ul>
+            <li>每个 step 进入/离开时，切换图片/视频、播放时间轴、更新 UI 状态</li>
+            <li>复杂叙事可拆为多个 pinned 段落，每段单独管理</li>
+          </ul>
+          <div class="row">
+            <a class="btn" href="../demo5/">下一页：Demo5（Snap）</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <script type="module" src="/src/demo4/main.js"></script>
+  </body>
+</html>
+

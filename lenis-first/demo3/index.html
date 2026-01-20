@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Demo3 · 视差作品页</title>
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="brand"><a class="link" href="../">← 返回</a> Demo3 · 视差作品页</div>
+      <nav class="nav">
+        <button class="btn" data-scroll-to="#hero">Hero</button>
+        <button class="btn" data-scroll-to="#works">作品</button>
+        <button class="btn" data-scroll-to="#about">关于</button>
+        <button class="btn" data-scroll-to="#contact">联系</button>
+      </nav>
+      <div class="actions">
+        <button id="modeNative" class="btn btn-ghost" type="button">原生滚动</button>
+        <button id="modeLenis" class="btn btn-active" type="button">Lenis 滚动</button>
+      </div>
+    </header>
+
+    <main class="page portfolio">
+      <section id="hero" class="section portfolio-hero">
+        <div class="hero-bg">
+          <div class="blob blob-a" data-parallax="-0.18"></div>
+          <div class="blob blob-b" data-parallax="0.12"></div>
+          <div class="gridlines" data-parallax="-0.06"></div>
+        </div>
+
+        <div class="hero">
+          <div class="hero-left">
+            <p class="kicker" data-parallax="-0.05">PORTFOLIO</p>
+            <h1 class="hero-title" data-parallax="-0.08">有视差的作品页</h1>
+            <p class="hero-sub" data-parallax="-0.03">
+              这里用 Lenis 提供丝滑滚动，再用滚动位置驱动元素做不同速度的位移（parallax）。
+            </p>
+            <div class="row">
+              <button class="btn" data-scroll-to="#works">看作品</button>
+              <button class="btn btn-ghost" data-scroll-to="#about">了解我</button>
+            </div>
+            <div class="meta meta-hero">
+              <div>mode: <span id="mode">Lenis</span></div>
+              <div>scrollY: <span id="scrollY">0</span></div>
+              <div>velocity: <span id="velocity">0</span></div>
+              <div>fps: <span id="fps">--</span></div>
+            </div>
+          </div>
+
+          <div class="hero-right">
+            <div class="shot shot-a" data-parallax="0.10">
+              <div class="shot-label">Case Study A</div>
+            </div>
+            <div class="shot shot-b" data-parallax="-0.14">
+              <div class="shot-label">Case Study B</div>
+            </div>
+            <div class="shot shot-c" data-parallax="0.18">
+              <div class="shot-label">Case Study C</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="works" class="section section-alt">
+        <div class="card portfolio-card">
+          <h2>作品精选</h2>
+          <p class="muted">滚动时观察每张卡片的“不同速度”与微倾斜，形成空间层次。</p>
+
+          <div class="works">
+            <article class="work" data-parallax="0.06">
+              <div class="work-media media-1"></div>
+              <div class="work-body">
+                <div class="work-title">交互式 Landing Page</div>
+                <div class="work-tags">Lenis · Micro-interactions · Motion</div>
+              </div>
+            </article>
+            <article class="work" data-parallax="-0.05">
+              <div class="work-media media-2"></div>
+              <div class="work-body">
+                <div class="work-title">数据可视化仪表盘</div>
+                <div class="work-tags">Charts · Performance · Design System</div>
+              </div>
+            </article>
+            <article class="work" data-parallax="0.08">
+              <div class="work-media media-3"></div>
+              <div class="work-body">
+                <div class="work-title">电商详情页改版</div>
+                <div class="work-tags">UX · CRO · Componentization</div>
+              </div>
+            </article>
+            <article class="work" data-parallax="-0.07">
+              <div class="work-media media-4"></div>
+              <div class="work-body">
+                <div class="work-title">3D/沉浸式专题</div>
+                <div class="work-tags">WebGL · Storytelling · GSAP</div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="about" class="section">
+        <div class="card portfolio-card">
+          <h2>关于我</h2>
+          <p class="muted">
+            Parallax 的关键不是“动得多”，而是“动得对”：大背景慢一点，小元素快一点，形成前后景。
+          </p>
+          <div class="about">
+            <div class="about-panel" data-parallax="0.05">
+              <div class="about-title">我擅长</div>
+              <ul class="about-list">
+                <li>交互设计与动效节奏</li>
+                <li>组件化与工程化落地</li>
+                <li>性能优化与可维护性</li>
+              </ul>
+            </div>
+            <div class="about-panel" data-parallax="-0.06">
+              <div class="about-title">这页用到的点</div>
+              <ul class="about-list">
+                <li>Lenis: 让滚动手感更顺</li>
+                <li>Parallax: 基于 scrollY + 系数位移</li>
+                <li>降级: prefers-reduced-motion 自动关闭视差</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact" class="section section-alt">
+        <div class="card portfolio-card">
+          <h2>联系</h2>
+          <p class="muted">这是 demo，没有真实表单；你可以继续改成自己的作品页结构。</p>
+          <div class="row">
+            <button class="btn" data-scroll-to="#hero">回到顶部</button>
+            <a class="btn btn-ghost" href="../demo1/">看 Demo1</a>
+            <a class="btn btn-ghost" href="../demo2/">看 Demo2</a>
+          </div>
+          <p class="hint">入口代码：<code>src/demo3/main.js</code></p>
+        </div>
+      </section>
+    </main>
+
+    <script type="module" src="/src/demo3/main.js"></script>
+  </body>
+</html>
+

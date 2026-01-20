@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Demo2 · Lenis + GSAP ScrollTrigger</title>
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="brand"><a class="link" href="../">← 返回</a> Demo2 · Lenis + ScrollTrigger</div>
+      <nav class="nav">
+        <button class="btn" data-scroll-to="#intro">介绍</button>
+        <button class="btn" data-scroll-to="#pin">Pin + Scrub</button>
+        <button class="btn" data-scroll-to="#notes">要点</button>
+      </nav>
+      <div class="actions">
+        <button id="modeNative" class="btn btn-ghost" type="button">原生滚动</button>
+        <button id="modeLenis" class="btn btn-active" type="button">Lenis 滚动</button>
+      </div>
+    </header>
+
+    <main class="page">
+      <section id="intro" class="section">
+        <div class="card">
+          <h1>Lenis + ScrollTrigger 联动</h1>
+          <p>
+            Lenis 负责“滚动手感”，ScrollTrigger 负责“滚动驱动动画”的触发点、pin、scrub、时间轴组织。
+          </p>
+          <p>切换右上角按钮，可对比原生 vs Lenis 下 ScrollTrigger 的表现。</p>
+          <div class="meta">
+            <div>scrollY: <span id="scrollY">0</span></div>
+            <div>progress: <span id="progress">0%</span></div>
+            <div>velocity: <span id="velocity">0</span></div>
+            <div>mode: <span id="mode">Lenis</span></div>
+          </div>
+        </div>
+      </section>
+
+      <section id="pin" class="section section-alt">
+        <div class="card">
+          <h2>ScrollTrigger：pin + scrub</h2>
+          <p>向下滚动：这一段会固定（pin），并把滚动进度映射成动画时间轴（scrub）。</p>
+          <div id="stDemo" class="st">
+            <div class="st-head">
+              <div class="st-title">ScrollTrigger Timeline</div>
+              <div class="st-bar"><div class="st-barFill"></div></div>
+            </div>
+            <div class="st-stage">
+              <div class="st-box st-boxA">A</div>
+              <div class="st-box st-boxB">B</div>
+              <div class="st-box st-boxC">C</div>
+            </div>
+            <div class="st-foot">向下滚动，观察方块变化与进度条。</div>
+          </div>
+        </div>
+      </section>
+
+      <section id="notes" class="section">
+        <div class="card">
+          <h2>联动要点</h2>
+          <ul>
+            <li>Lenis 模式下：在 <code>lenis.on('scroll')</code> 里调用 <code>ScrollTrigger.update()</code></li>
+            <li>切换模式/布局变化：调用 <code>ScrollTrigger.refresh()</code> 让触发点重算</li>
+          </ul>
+          <div class="row">
+            <a class="btn" href="../demo1/">回 Demo1：入门对比</a>
+          </div>
+          <p class="hint">打开 <code>src/demo2/main.js</code> 看代码入口。</p>
+        </div>
+      </section>
+    </main>
+
+    <script type="module" src="/src/demo2/main.js"></script>
+  </body>
+</html>
+

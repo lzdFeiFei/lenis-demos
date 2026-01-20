@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Demo1 · Lenis 入门对比</title>
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="brand"><a class="link" href="../">← 返回</a> Demo1 · 入门对比</div>
+      <nav class="nav">
+        <button class="btn" data-scroll-to="#s1">第一屏</button>
+        <button class="btn" data-scroll-to="#s2">第二屏</button>
+        <button class="btn" data-scroll-to="#s3">第三屏</button>
+        <button class="btn" data-scroll-to="#s4">第四屏</button>
+      </nav>
+      <div class="actions">
+        <button id="modeNative" class="btn btn-ghost" type="button">原生滚动</button>
+        <button id="modeLenis" class="btn btn-active" type="button">Lenis 滚动</button>
+      </div>
+    </header>
+
+    <main class="page">
+      <section id="s1" class="section">
+        <div class="card">
+          <h1>滚动手感对比</h1>
+          <p>切换右上角按钮，感受“原生滚动”与“Lenis 平滑滚动”的差异。</p>
+          <p>试试滚轮 / 触控板滚动，或点击顶部按钮快速跳转。</p>
+          <div class="meta">
+            <div>scrollY: <span id="scrollY">0</span></div>
+            <div>progress: <span id="progress">0%</span></div>
+            <div>velocity: <span id="velocity">0</span></div>
+            <div>mode: <span id="mode">Lenis</span></div>
+          </div>
+        </div>
+      </section>
+
+      <section id="s2" class="section section-alt">
+        <div class="card">
+          <h2>Lenis 的核心循环</h2>
+          <ol>
+            <li>创建 Lenis 实例</li>
+            <li>每帧调用 <code>lenis.raf(time)</code></li>
+            <li>可选：监听 <code>scroll</code> 事件做联动</li>
+          </ol>
+        </div>
+      </section>
+
+      <section id="s3" class="section">
+        <div class="card">
+          <h2>scrollTo / 锚点跳转</h2>
+          <p>Lenis 提供 <code>lenis.scrollTo(target, options)</code>，适合做导航、目录、返回顶部。</p>
+          <div class="row">
+            <button class="btn" data-scroll-to="#s1">回到顶部</button>
+            <button class="btn" data-scroll-to="#s4">去到底部</button>
+          </div>
+        </div>
+      </section>
+
+      <section id="s4" class="section section-alt">
+        <div class="card">
+          <h2>下一步建议</h2>
+          <ul>
+            <li>把 <code>duration/easing</code> 调到你喜欢的手感</li>
+            <li>在 <code>lenis.on('scroll')</code> 里联动进度条、视差等效果</li>
+            <li>进阶：接入 GSAP ScrollTrigger 做滚动驱动动画</li>
+          </ul>
+          <div class="row">
+            <a class="btn" href="../demo2/">去 Demo2：进阶联动</a>
+          </div>
+          <p class="hint">打开 <code>src/demo1/main.js</code> 看代码入口。</p>
+        </div>
+      </section>
+    </main>
+
+    <script type="module" src="/src/demo1/main.js"></script>
+  </body>
+</html>
+

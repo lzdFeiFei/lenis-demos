@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Demo6 · 进度条 + 目录高亮</title>
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="brand"><a class="link" href="../">← 返回</a> Demo6 · 进度条 + 目录</div>
+      <nav class="nav">
+        <button class="btn" data-scroll-to="#c1">第一章</button>
+        <button class="btn" data-scroll-to="#c2">第二章</button>
+        <button class="btn" data-scroll-to="#c3">第三章</button>
+        <button class="btn" data-scroll-to="#c4">第四章</button>
+      </nav>
+      <div class="actions">
+        <button id="modeNative" class="btn btn-ghost" type="button">原生滚动</button>
+        <button id="modeLenis" class="btn btn-active" type="button">Lenis 滚动</button>
+      </div>
+    </header>
+
+    <div class="progress">
+      <div class="progress-bar" id="progressBar"></div>
+    </div>
+
+    <main class="page toc-page">
+      <aside class="toc">
+        <div class="toc-title">目录</div>
+        <a class="toc-link is-active" href="#c1" data-toc="#c1">第一章</a>
+        <a class="toc-link" href="#c2" data-toc="#c2">第二章</a>
+        <a class="toc-link" href="#c3" data-toc="#c3">第三章</a>
+        <a class="toc-link" href="#c4" data-toc="#c4">第四章</a>
+      </aside>
+
+      <div class="toc-content">
+        <section id="c1" class="section section-alt">
+          <div class="card">
+            <h1>进度条 + 目录高亮</h1>
+            <p class="muted">滚动时更新进度条，并自动高亮当前章节。</p>
+            <p class="hint">入口代码：<code>src/demo6/main.js</code></p>
+          </div>
+        </section>
+        <section id="c2" class="section">
+          <div class="card">
+            <h2>第二章</h2>
+            <p class="muted">目录高亮一般用 IntersectionObserver 或 ScrollTrigger 来做。</p>
+          </div>
+        </section>
+        <section id="c3" class="section section-alt">
+          <div class="card">
+            <h2>第三章</h2>
+            <p class="muted">进度条可用 scrollY / (scrollHeight - innerHeight)。</p>
+          </div>
+        </section>
+        <section id="c4" class="section">
+          <div class="card">
+            <h2>第四章</h2>
+            <div class="row">
+              <a class="btn" href="../demo7/">下一页：Demo7（Reveal）</a>
+            </div>
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <script type="module" src="/src/demo6/main.js"></script>
+  </body>
+</html>
+

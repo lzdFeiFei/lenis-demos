@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Demo5 · Section Snap</title>
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="brand"><a class="link" href="../">← 返回</a> Demo5 · Section Snap</div>
+      <nav class="nav">
+        <button class="btn" data-scroll-to="#snap1">A</button>
+        <button class="btn" data-scroll-to="#snap2">B</button>
+        <button class="btn" data-scroll-to="#snap3">C</button>
+        <button class="btn" data-scroll-to="#snap4">D</button>
+      </nav>
+      <div class="actions">
+        <button id="modeNative" class="btn btn-ghost" type="button">原生滚动</button>
+        <button id="modeLenis" class="btn btn-active" type="button">Lenis 滚动</button>
+      </div>
+    </header>
+
+    <main class="page snap-page">
+      <section id="snap1" class="section snap snap-a">
+        <div class="card">
+          <h1>Snap：滚动停止后自动对齐</h1>
+          <p class="muted">演示：滚动停下来后，会自动吸附到最近的整屏 section。</p>
+          <p class="hint">入口代码：<code>src/demo5/main.js</code></p>
+        </div>
+      </section>
+      <section id="snap2" class="section snap snap-b">
+        <div class="card">
+          <h2>适用场景</h2>
+          <ul>
+            <li>产品页/专题页：一屏一个概念</li>
+            <li>海报式作品集：节奏更统一</li>
+          </ul>
+        </div>
+      </section>
+      <section id="snap3" class="section snap snap-c">
+        <div class="card">
+          <h2>实现方式</h2>
+          <ul>
+            <li>监听滚动结束（debounce），计算最近 section，调用 <code>scrollTo</code></li>
+            <li>Lenis 模式用 <code>lenis.scrollTo</code>，原生用 <code>window.scrollTo</code></li>
+          </ul>
+        </div>
+      </section>
+      <section id="snap4" class="section snap snap-d">
+        <div class="card">
+          <h2>继续</h2>
+          <div class="row">
+            <a class="btn" href="../demo6/">下一页：Demo6（进度条 + 目录高亮）</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <script type="module" src="/src/demo5/main.js"></script>
+  </body>
+</html>
+

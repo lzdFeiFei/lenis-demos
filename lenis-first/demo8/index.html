@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Demo8 · 纵向驱动横向画廊</title>
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="brand"><a class="link" href="../">← 返回</a> Demo8 · 横向画廊</div>
+      <nav class="nav">
+        <button class="btn" data-scroll-to="#hIntro">Intro</button>
+        <button class="btn" data-scroll-to="#hGallery">Gallery</button>
+        <button class="btn" data-scroll-to="#hEnd">End</button>
+      </nav>
+      <div class="actions">
+        <button id="modeNative" class="btn btn-ghost" type="button">原生滚动</button>
+        <button id="modeLenis" class="btn btn-active" type="button">Lenis 滚动</button>
+      </div>
+    </header>
+
+    <main class="page">
+      <section id="hIntro" class="section">
+        <div class="card">
+          <h1>纵向滚动驱动横向移动</h1>
+          <p class="muted">ScrollTrigger pin 一段区域，滚动时把 track translateX。</p>
+          <p class="hint">入口代码：<code>src/demo8/main.js</code></p>
+        </div>
+      </section>
+
+      <section id="hGallery" class="section section-alt">
+        <div class="card">
+          <h2>Gallery</h2>
+          <div class="hwrap" id="hwrap">
+            <div class="htrack" id="htrack">
+              <div class="hcard h1">01</div>
+              <div class="hcard h2">02</div>
+              <div class="hcard h3">03</div>
+              <div class="hcard h4">04</div>
+              <div class="hcard h5">05</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="hEnd" class="section">
+        <div class="card">
+          <h2>继续</h2>
+          <div class="row">
+            <a class="btn" href="../demo9/">下一页：Demo9（滚动容器）</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <script type="module" src="/src/demo8/main.js"></script>
+  </body>
+</html>
+

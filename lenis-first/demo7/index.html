@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Demo7 · Reveal</title>
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="brand"><a class="link" href="../">← 返回</a> Demo7 · Reveal</div>
+      <nav class="nav">
+        <button class="btn" data-scroll-to="#r1">Start</button>
+        <button class="btn" data-scroll-to="#r2">Grid</button>
+        <button class="btn" data-scroll-to="#r3">End</button>
+      </nav>
+      <div class="actions">
+        <button id="modeNative" class="btn btn-ghost" type="button">原生滚动</button>
+        <button id="modeLenis" class="btn btn-active" type="button">Lenis 滚动</button>
+      </div>
+    </header>
+
+    <main class="page">
+      <section id="r1" class="section">
+        <div class="card reveal-card">
+          <h1 class="reveal">滚动 Reveal</h1>
+          <p class="muted reveal">元素进入视口时做淡入/上移/模糊消失，适合作品页与内容页。</p>
+          <p class="hint">入口代码：<code>src/demo7/main.js</code></p>
+        </div>
+      </section>
+
+      <section id="r2" class="section section-alt">
+        <div class="card">
+          <h2 class="reveal">Grid</h2>
+          <div class="reveal-grid">
+            <div class="reveal-tile reveal">Tile A</div>
+            <div class="reveal-tile reveal">Tile B</div>
+            <div class="reveal-tile reveal">Tile C</div>
+            <div class="reveal-tile reveal">Tile D</div>
+            <div class="reveal-tile reveal">Tile E</div>
+            <div class="reveal-tile reveal">Tile F</div>
+          </div>
+        </div>
+      </section>
+
+      <section id="r3" class="section">
+        <div class="card">
+          <h2 class="reveal">Done</h2>
+          <div class="row">
+            <a class="btn" href="../demo8/">下一页：Demo8（横向画廊）</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <script type="module" src="/src/demo7/main.js"></script>
+  </body>
+</html>
+
